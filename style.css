@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #161616;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.services {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 55px 28px 80px;
+}
+
+.intro {
+  text-align: center;
+  margin: 0 auto 50px;
+  max-width: 850px;
+}
+
+.intro h1 {
+  margin: 0 0 26px;
+  line-height: 1.15;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 800;
+}
+
+.intro p {
+  max-width: 690px;
+  margin: 0 auto;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.intro .credit {
+  margin-top: 18px;
+  font-size: 0.88rem;
+  letter-spacing: 0.02em;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  aspect-ratio: 1.06;
+  color: #fff;
+  padding: 30px 12px 22px;
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  position: relative;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: clamp(1.05rem, 1.9vw, 1.4rem);
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.icon {
+  display: block;
+  width: 43%;
+  height: auto;
+  margin: auto;
+  fill: none;
+  stroke: currentColor;
+  color: rgb(255 255 255 / 54%);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.card--consulting {
+  background-image: linear-gradient(rgb(0 0 0 / 47%), rgb(0 0 0 / 47%)), url("assets/consulting.svg");
+}
+
+.card--strategy {
+  background-color: #ef5c08;
+}
+
+.card--investment {
+  background-image: linear-gradient(rgb(0 0 0 / 47%), rgb(0 0 0 / 47%)), url("assets/investment.svg");
+}
+
+.card--marketing {
+  background-color: #94cb04;
+}
+
+.card--startup {
+  background-image: linear-gradient(rgb(0 0 0 / 47%), rgb(0 0 0 / 47%)), url("assets/startup.svg");
+}
+
+.card--crisis {
+  background-color: #28c6c1;
+}
+
+@media (max-width: 800px) {
+  .services { padding: 44px 24px 60px; }
+  .intro { margin-bottom: 36px; }
+  .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+}
+
+@media (max-width: 500px) {
+  .services { padding: 35px 18px 45px; }
+  .intro h1 { font-size: 1.95rem; margin-bottom: 17px; }
+  .intro p { font-size: 0.95rem; }
+  .service-grid { grid-template-columns: 1fr; gap: 12px; }
+  .card { padding-top: 24px; }
+  .card h2 { font-size: 1.18rem; }
+}
